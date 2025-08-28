@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+        <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+        <nav class="flex w-full h-[100px] bg-[#FFFFFF] rounded-none justify-between">
+            <div class="flex w-[195.72px] h-[50px] mt-[27px] mb-[54px] ml-[60px] mr-[100px]">
+                <img src="assets/logo.png" alt="" srcset="">
+                <h1 class="text-[#006747] font-extrabold">Emergency<br>Service</h1>
+            </div>
+            <div class="flex">
+                <button class="flex w-[123px] h-[52px] rounded-[50px] bg-[#41FF6B]/10 mt-[24px] mb-[24px] mr-[20px]"> <p class="">0</p> <img src="assets/heart.png" alt="" srcset=""> </button>
+                <button class="flex w-[106px] h-[52px] rounded-[50px] bg-[#41FF6B]/10 mt-[24px] mb-[24px] ml-[20px] mr-[20px] px-[20px] py-[14px] text-[#000000]"><p class=" w-[32px] h-[24px] py-[14px] pl-[20px] pr-[10px] text-black text-[16px] font-bold">100</p> <img src="assets/coin.png" alt="" class="w-[24px] h-[24px] pt-[14px] pb-[14px] pr-[14px] pl-[10px] " srcset=""></button>
+                <button class="flex w-[127px] h-[52px] mt-[24px] mb-[24px] ml-[20px] mr-[61px] rounded-[50px] bg-[#00A63E] px-[36px] py-[14px] text-[#FFFFFF]">2 Copy</button>
+            </div>
+        </nav>
+</head>
+<section class="w-[1920px] h-[239px] bg-[#013223] flex flex-col items-center">
+    <img src="assets/logo.png" alt="" srcset="" class="w-[92px] h-[92px] mt-[21px] mb-[11px] ml-[914px] mr-[914px]">
+    <h1 class="font-semibold text-[40px] text-[#FFFFFF]">জরুরি সেবা ডিরেক্টরি</h1>
+    <p class="font-semibold text-[20px] text-[#FFFFFF]">Government Emergency Services at Your Fingertip – A Project by  Government of the People’s Republic of Bangladesh</p>
+
+
+</section>
+<div class="grid grid-cols-3 gap-6 p-6 w-[1800px] h-[1140px] mt-[48px] mb-[86px] mr-[61px] ml-[59px] border-gray-500">
+    <!-- card1 -->
+    <div class="w-[436px] h-[360px] rounded-[12px] bg-blue mt-[48px] mb-[30px] ml-[59px] mr-[30px] border-blue-500">
+    <div class="flex justify-between">
+        <img src="assets/emergency.png" alt="" srcset="" class="w-[60px] h-[60px] rounded-[16px] bg-[#FFE3E2] mt-[32px] mb-[16px] ml-[32px] mr-[290px]">
+        <i class="fa-regular fa-heart text-black text-2xl mt-[50px] mb-[32px] mr-[32px] ml-[290px]"></i>
+        
+
+    </div>
+    <h3 class="w-full h-auto font-bold text-[24px] text-[#111111]/100 mt-[16px] mb-[2px] ml-[32px] mr-[32px]">জাতীয় জরুরি সেবা</h3>
+    <p class="w-full h-auto text-[#5C5C5C]/100 ml-[32px] mr-[32px] mt-[2px] mb-[24px]">National Emergency</p>
+    <p class="w-full h-auto mt-[24px] mb-[16px] ml-[32px] mr-[32px] font-extrabold text-[#111111]/100">999</p>
+    <button class="w-auto h-auto rounded-[9999px] bg-gray-100 text-[#5C5C5C] mt-[24px] mb-[16px] ml-[32px] mr-[32px]">সার্বজনীন</button>
+        <div class="flex justify-between">
+    <div class="flex space-x-4">
+        <button id="copyBtn" class="flex items-center justify-center space-x-2 bg-white text-[#5C5C5C] px-4 py-2 rounded-[8px] w-[182px] h-[40px] rounded border border-gray-500">
+            <i class="fa-regular fa-copy"></i>
+            <span>Copy</span>
+        </button>
+        <button id="callBtn" class="flex items-center justify-center space-x-2 bg-[#00A63E] text-white px-4 py-2 rounded-[8px] w-[182px] h-[40px] ">
+            <i class="fa-solid fa-phone"></i>
+            <span>Call</span>
+        </button>
+
+
+
+
+
+<body>
+    <script>
+       
+  
+        const callBtn = document.getElementById('callBtn');
+        const callHistoryContainer = document.getElementById('callHistoryContainer');
+        const callList = document.getElementById('callList');
+        const clearBtn = document.getElementById('clearBtn');
+        const callNames = ["জাতীয় জরুরি সেবা <br>999",
+            "অ্যাম্বুলেন্স <br>1994-999999",
+            "পুলিশ <br> 999",
+            "জাতীয় জরুরি সেবা <br> 999",
+            "জাতীয় জরুরি সেবা <br> 999",
+            "জাতীয় জরুরি সেবা <br> 999",
+            ];
+            let callIndex = 0;
+        callBtn.addEventListener('click',()=> {
+            callHistoryContainer.classList.remove('hidden');
+
+            const callItem = document.createElement('div');
+            const now = new Date();
+            const timeString = now.toLocaleTimeString();
+            const name = callNames[callIndex % callNames.length];
+            callIndex++;
+            callItem.classname = "flex justify-between items-center border-b pb-1";
+            callItem.innerHTML = `<span>${name}</span>
+            <span>${timeString}</span>`;
+            callList.appendChild(callItem);
+        });
+        clearBtn.addEventListener('click',()=> {
+            callList.innerHTML = '';
+            callIndex = 0;
+
+        });
+
+
+    </script>
+</body>
+</html>
