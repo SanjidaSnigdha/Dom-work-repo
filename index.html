@@ -8,7 +8,14 @@
         <link rel="stylesheet"
         href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
 
-        <nav class="flex w-full h-[100px] bg-[#FFFFFF] rounded-none justify-between">
+     
+</head>
+<body>
+
+    <!-- Call History Container -->
+ <div id="callHistoryContainer" class="hidden w-[500px] p-4 bg-white border rounded shadow mt-6 ml-10"> <h2 class="font-bold text-lg mb-2">Call History</h2> <div id="callList" class="space-y-1"></div> <button id="clearBtn" class="mt-4 px-4 py-2 bg-red-500 text-white rounded">Clear History</button> </div>
+
+    <nav class="flex w-full h-[100px] bg-[#FFFFFF] rounded-none justify-between">
             <div class="flex w-[195.72px] h-[50px] mt-[27px] mb-[54px] ml-[60px] mr-[100px]">
                 <img src="assets/logo.png" alt="" srcset="">
                 <h1 class="text-[#006747] font-extrabold">Emergency<br>Service</h1>
@@ -19,7 +26,6 @@
                 <button class="flex w-[127px] h-[52px] mt-[24px] mb-[24px] ml-[20px] mr-[61px] rounded-[50px] bg-[#00A63E] px-[36px] py-[14px] text-[#FFFFFF]">2 Copy</button>
             </div>
         </nav>
-</head>
 <section class="w-[1920px] h-[239px] bg-[#013223] flex flex-col items-center">
     <img src="assets/logo.png" alt="" srcset="" class="w-[92px] h-[92px] mt-[21px] mb-[11px] ml-[914px] mr-[914px]">
     <h1 class="font-semibold text-[40px] text-[#FFFFFF]">জরুরি সেবা ডিরেক্টরি</h1>
@@ -27,39 +33,225 @@
 
 
 </section>
-<div class="grid grid-cols-3 gap-6 p-6 w-[1800px] h-[1140px] mt-[48px] mb-[86px] mr-[61px] ml-[59px] border-gray-500">
-    <!-- card1 -->
-    <div class="w-[436px] h-[360px] rounded-[12px] bg-blue mt-[48px] mb-[30px] ml-[59px] mr-[30px] border-blue-500">
-    <div class="flex justify-between">
-        <img src="assets/emergency.png" alt="" srcset="" class="w-[60px] h-[60px] rounded-[16px] bg-[#FFE3E2] mt-[32px] mb-[16px] ml-[32px] mr-[290px]">
-        <i class="fa-regular fa-heart text-black text-2xl mt-[50px] mb-[32px] mr-[32px] ml-[290px]"></i>
-        
+    <div class="w-[1370px] h-[1140px] mt-[48px] mb-[86px] ml-[59px] mr-[30px] rounded-none bg-[#5C5C5C]/3">
+     
+    <div class="grid grid-cols-3 gap-6">
+        <!-- card1 -->
+        <div class="w-[450px] h-[420px] rounded-[12px] bg-[#FFFFFF]/100">
+            <div class="flex justify-between w-[372px] h-[60px] mb-[16px] mt-[32px] ml-[32px] mr-[32px]">
+                <img src="assets/emergency.png" alt="" srcset="" class="w-[60px] h-[60px] rounded-[16px] bg-[#FFE3E2]/100 mt-[0px] mb-[0px] ml-[0px] mr-[10px]">
+                <i class="fa-regular fa-heart text-gray-500"></i>
+
+            </div>
+            <h1 class="w-[372px] h-[32px] font-bold text-[24px] text-[#111111]/100 mt-[16px] mb-[2px] ml-[32px] mr-[32px]">জাতীয় জরুরি সেবা</h1>
+            <p class="w-[372px] h-[21px] text-[24px] text-[#5C5C5C]/100 mt-[2px] mb-[24px] ml-[32px] mr-[32px]">National Emergency</p>
+            <p class="w-[372px] h-[38px] mt-[24px] mb-[2] ml-[32px] mr-[32px] font-bold text-[#111111]/100 text-[35px]">999</p>
+            <button class="w-[103px] h-[37px] rounded-[9999px] font-normal text-[18px] mt-[24px] mb-[24px] ml-[32px] mr-[50px] py-6 px-16 bg-[#5C5C5C]/10 flex items-center justify-center">সার্বজনীন </button>
+            <div class=" flex justify-between w-[372px] h-[40px] mt-[24px] mb-[32px] ml-[32px] mr-[32px]">
+                <button class="flex justify-center items-center gap-2 mt-[24px] mb-[32px] ml-[10px] mr-[8px] rounded-[8px] w-[182px] h-[40px] bg-[#FFFFFF] border-[1px] border-gray-300">
+                    <i class="fa-regular fa-copy "></i> Copy</button>
+                <button id="callBtn1" class="callBtn w-[182px] h-[40px] mt-[24px] mb-[32px] ml-[8px] mr-[8px] bg-[#00A63E] rounded-[8px] flex justify-center items-center text-[#FFFFFF]/100">
+                    <i class="fa-solid fa-phone "></i> Call</button>
+
+            </div>
+          
+                
+
+            </div>
+            <!-- card2 -->
+
+        <div class="w-[450px] h-[420px] rounded-[12px] bg-[#FFFFFF]/100">
+            <div class="flex justify-between w-[372px] h-[60px] mb-[16px] mt-[32px] ml-[32px] mr-[32px]">
+                <img src="assets/police.png" alt="" srcset="" class="w-[60px] h-[60px] rounded-[16px] bg-[#FFE3E2]/100 mt-[0px] mb-[0px] ml-[0px] mr-[10px]">
+                <i class="fa-regular fa-heart text-gray-500"></i>
+
+            </div>
+            <h1 class="w-[372px] h-[32px] font-bold text-[24px] text-[#111111]/100 mt-[16px] mb-[2px] ml-[32px] mr-[32px]">পুলিশ</h1>
+            <p class="w-[372px] h-[21px] text-[24px] text-[#5C5C5C]/100 mt-[2px] mb-[24px] ml-[32px] mr-[32px]">Police</p>
+            <p class="w-[372px] h-[38px] mt-[24px] mb-[2] ml-[32px] mr-[32px] font-bold text-[#111111]/100 text-[35px]">999</p>
+            <button class="w-[103px] h-[37px] rounded-[9999px] font-normal text-[18px] mt-[24px] mb-[24px] ml-[32px] mr-[50px] py-6 px-16 bg-[#5C5C5C]/10 flex items-center justify-center">পুলিশ</button>
+            <div class=" flex justify-between w-[372px] h-[40px] mt-[24px] mb-[32px] ml-[32px] mr-[32px]">
+                <button class="flex justify-center items-center gap-2 mt-[24px] mb-[32px] ml-[10px] mr-[8px] rounded-[8px] w-[182px] h-[40px] bg-[#FFFFFF] border-[1px] border-gray-300">
+                    <i class="fa-regular fa-copy "></i> Copy</button>
+                <button id="callBtn2" class="callBtn w-[182px] h-[40px] mt-[24px] mb-[32px] ml-[8px] mr-[8px] bg-[#00A63E] rounded-[8px] flex justify-center items-center text-[#FFFFFF]/100">
+                    <i class="fa-solid fa-phone "></i> Call</button>
+
+            </div>
+          
+                
+
+            </div>
+
+        <!-- card3 -->
+        <div class="w-[450px] h-[420px] rounded-[12px] bg-[#FFFFFF]/100">
+            <div class="flex justify-between w-[372px] h-[60px] mb-[16px] mt-[32px] ml-[32px] mr-[32px]">
+                <img src="assets/fire-service.png" alt="" srcset="" class="w-[60px] h-[60px] rounded-[16px] bg-[#FFE3E2]/100 mt-[0px] mb-[0px] ml-[0px] mr-[10px]">
+                <i class="fa-regular fa-heart text-gray-500"></i>
+
+            </div>
+            <h1 class="w-[372px] h-[32px] font-bold text-[24px] text-[#111111]/100 mt-[16px] mb-[2px] ml-[32px] mr-[32px]">ফায়ার সার্ভিস</h1>
+            <p class="w-[372px] h-[21px] text-[24px] text-[#5C5C5C]/100 mt-[2px] mb-[24px] ml-[32px] mr-[32px]">Fire Service</p>
+            <p class="w-[372px] h-[38px] mt-[24px] mb-[2] ml-[32px] mr-[32px] font-bold text-[#111111]/100 text-[35px]">999</p>
+            <button class="w-[103px] h-[37px] rounded-[9999px] font-normal text-[18px] mt-[24px] mb-[24px] ml-[32px] mr-[50px] py-6 px-16 bg-[#5C5C5C]/10 flex items-center justify-center">ফায়ার </button>
+            <div class=" flex justify-between w-[372px] h-[40px] mt-[24px] mb-[32px] ml-[32px] mr-[32px]">
+                <button class="flex justify-center items-center gap-2 mt-[24px] mb-[32px] ml-[10px] mr-[8px] rounded-[8px] w-[182px] h-[40px] bg-[#FFFFFF] border-[1px] border-gray-300">
+                    <i class="fa-regular fa-copy "></i> Copy</button>
+                <button id="callBtn3" class="callBtn w-[182px] h-[40px] mt-[24px] mb-[32px] ml-[8px] mr-[8px] bg-[#00A63E] rounded-[8px] flex justify-center items-center text-[#FFFFFF]/100">
+                    <i class="fa-solid fa-phone "></i> Call</button>
+
+            </div>
+          
+                
+
+            </div>
+
+        <!-- card4 -->
+        <div class="w-[450px] h-[420px] rounded-[12px] bg-[#FFFFFF]/100">
+            <div class="flex justify-between w-[372px] h-[60px] mb-[16px] mt-[32px] ml-[32px] mr-[32px]">
+                <img src="assets/ambulance.png" alt="" srcset="" class="w-[60px] h-[60px] rounded-[16px] bg-[#FFE3E2]/100 mt-[0px] mb-[0px] ml-[0px] mr-[10px]">
+                <i class="fa-regular fa-heart text-gray-500"></i>
+
+            </div>
+            <h1 class="w-[372px] h-[32px] font-bold text-[24px] text-[#111111]/100 mt-[16px] mb-[2px] ml-[32px] mr-[32px]">অ্যাম্বুলেন্স</h1>
+            <p class="w-[372px] h-[21px] text-[24px] text-[#5C5C5C]/100 mt-[2px] mb-[24px] ml-[32px] mr-[32px]">Ambulance</p>
+            <p class="w-[372px] h-[38px] mt-[24px] mb-[2] ml-[32px] mr-[32px] font-bold text-[#111111]/100 text-[35px]">1994-999999</p>
+            <button class="w-[103px] h-[37px] rounded-[9999px] font-normal text-[18px] mt-[24px] mb-[24px] ml-[32px] mr-[50px] py-6 px-16 bg-[#5C5C5C]/10 flex items-center justify-center">স্বাস্থ্য </button>
+            <div class=" flex justify-between w-[372px] h-[40px] mt-[24px] mb-[32px] ml-[32px] mr-[32px]">
+                <button class="flex justify-center items-center gap-2 mt-[24px] mb-[32px] ml-[10px] mr-[8px] rounded-[8px] w-[182px] h-[40px] bg-[#FFFFFF] border-[1px] border-gray-300">
+                    <i class="fa-regular fa-copy "></i> Copy</button>
+                <button id="callBtn4" class="callBtn w-[182px] h-[40px] mt-[24px] mb-[32px] ml-[8px] mr-[8px] bg-[#00A63E] rounded-[8px] flex justify-center items-center text-[#FFFFFF]/100">
+                    <i class="fa-solid fa-phone "></i> Call</button>
+
+            </div>
+          
+                
+
+            </div>
+
+        <!-- card5 -->
+        <div class="w-[450px] h-[420px] rounded-[12px] bg-[#FFFFFF]/100">
+            <div class="flex justify-between w-[372px] h-[60px] mb-[16px] mt-[32px] ml-[32px] mr-[32px]">
+                <img src="assets/emergency.png" alt="" srcset="" class="w-[60px] h-[60px] rounded-[16px] bg-[#FFE3E2]/100 mt-[0px] mb-[0px] ml-[0px] mr-[10px]">
+                <i class="fa-regular fa-heart text-gray-500"></i>
+
+            </div>
+            <h1 class="w-[372px] h-[32px] font-bold text-[24px] text-[#111111]/100 mt-[16px] mb-[2px] ml-[32px] mr-[32px]">নারী ও শিশু সহায়তা</h1>
+            <p class="w-[372px] h-[21px] text-[24px] text-[#5C5C5C]/100 mt-[2px] mb-[24px] ml-[32px] mr-[32px]">Women & Child Helpline</p>
+            <p class="w-[372px] h-[38px] mt-[24px] mb-[2] ml-[32px] mr-[32px] font-bold text-[#111111]/100 text-[35px]">109</p>
+            <button class="w-[103px] h-[37px] rounded-[9999px] font-normal text-[18px] mt-[24px] mb-[24px] ml-[32px] mr-[50px] py-6 px-16 bg-[#5C5C5C]/10 flex items-center justify-center">সহায়তা </button>
+            <div class=" flex justify-between w-[372px] h-[40px] mt-[24px] mb-[32px] ml-[32px] mr-[32px]">
+                <button class="flex justify-center items-center gap-2 mt-[24px] mb-[32px] ml-[10px] mr-[8px] rounded-[8px] w-[182px] h-[40px] bg-[#FFFFFF] border-[1px] border-gray-300">
+                    <i class="fa-regular fa-copy "></i> Copy</button>
+                <button id="callBtn5" class="callBtn w-[182px] h-[40px] mt-[24px] mb-[32px] ml-[8px] mr-[8px] bg-[#00A63E] rounded-[8px] flex justify-center items-center text-[#FFFFFF]/100">
+                    <i class="fa-solid fa-phone "></i> Call</button>
+
+            </div>
+          
+                
+
+            </div>
+
+        <!-- card6 -->
+        <div class="w-[450px] h-[420px] rounded-[12px] bg-[#FFFFFF]/100">
+            <div class="flex justify-between w-[372px] h-[60px] mb-[16px] mt-[32px] ml-[32px] mr-[32px]">
+                <img src="assets/emergency.png" alt="" srcset="" class="w-[60px] h-[60px] rounded-[16px] bg-[#FFE3E2]/100 mt-[0px] mb-[0px] ml-[0px] mr-[10px]">
+                <i class="fa-regular fa-heart text-gray-500"></i>
+
+            </div>
+            <h1 class="w-[372px] h-[32px] font-bold text-[24px] text-[#111111]/100 mt-[16px] mb-[2px] ml-[32px] mr-[32px]">দুদক</h1>
+            <p class="w-[372px] h-[21px] text-[24px] text-[#5C5C5C]/100 mt-[2px] mb-[24px] ml-[32px] mr-[32px]">Anti-Corruption</p>
+            <p class="w-[372px] h-[38px] mt-[24px] mb-[2] ml-[32px] mr-[32px] font-bold text-[#111111]/100 text-[35px]">106</p>
+            <button class="w-[103px] h-[37px] rounded-[9999px] font-normal text-[18px] mt-[24px] mb-[24px] ml-[32px] mr-[50px] py-6 px-16 bg-[#5C5C5C]/10 flex items-center justify-center">সরকারি</button>
+            <div class=" flex justify-between w-[372px] h-[40px] mt-[24px] mb-[32px] ml-[32px] mr-[32px]">
+                <button class="flex justify-center items-center gap-2 mt-[24px] mb-[32px] ml-[10px] mr-[8px] rounded-[8px] w-[182px] h-[40px] bg-[#FFFFFF] border-[1px] border-gray-300">
+                    <i class="fa-regular fa-copy "></i> Copy</button>
+                <button id="callBtn6" class="callBtn w-[182px] h-[40px] mt-[24px] mb-[32px] ml-[8px] mr-[8px] bg-[#00A63E] rounded-[8px] flex justify-center items-center text-[#FFFFFF]/100">
+                    <i class="fa-solid fa-phone "></i> Call</button>
+
+            </div>
+          
+                
+
+            </div>
+
+        <!-- card7 -->
+        <div class="w-[450px] h-[420px] rounded-[12px] bg-[#FFFFFF]/100">
+            <div class="flex justify-between w-[372px] h-[60px] mb-[16px] mt-[32px] ml-[32px] mr-[32px]">
+                <img src="assets/emergency.png" alt="" srcset="" class="w-[60px] h-[60px] rounded-[16px] bg-[#FFE3E2]/100 mt-[0px] mb-[0px] ml-[0px] mr-[10px]">
+                <i class="fa-regular fa-heart text-gray-500"></i>
+
+            </div>
+            <h1 class="w-[372px] h-[32px] font-bold text-[24px] text-[#111111]/100 mt-[16px] mb-[2px] ml-[32px] mr-[32px]">বিদ্যুৎ বিভ্রাট</h1>
+            <p class="w-[372px] h-[21px] text-[24px] text-[#5C5C5C]/100 mt-[2px] mb-[24px] ml-[32px] mr-[32px]">Electricity Outage</p>
+            <p class="w-[372px] h-[38px] mt-[24px] mb-[2] ml-[32px] mr-[32px] font-bold text-[#111111]/100 text-[35px]">16216</p>
+            <button class="w-[103px] h-[37px] rounded-[9999px] font-normal text-[18px] mt-[24px] mb-[24px] ml-[32px] mr-[50px] py-6 px-16 bg-[#5C5C5C]/10 flex items-center justify-center">বিদ্যুৎ </button>
+            <div class=" flex justify-between w-[372px] h-[40px] mt-[24px] mb-[32px] ml-[32px] mr-[32px]">
+                <button class="flex justify-center items-center gap-2 mt-[24px] mb-[32px] ml-[10px] mr-[8px] rounded-[8px] w-[182px] h-[40px] bg-[#FFFFFF] border-[1px] border-gray-300">
+                    <i class="fa-regular fa-copy "></i> Copy</button>
+                <button id="callBtn7" class="callBtn w-[182px] h-[40px] mt-[24px] mb-[32px] ml-[8px] mr-[8px] bg-[#00A63E] rounded-[8px] flex justify-center items-center text-[#FFFFFF]/100">
+                    <i class="fa-solid fa-phone "></i> Call</button>
+
+            </div>
+          
+                
+
+            </div>
+
+        <!-- card8 -->
+        <div class="w-[450px] h-[420px] rounded-[12px] bg-[#FFFFFF]/100">
+            <div class="flex justify-between w-[372px] h-[60px] mb-[16px] mt-[32px] ml-[32px] mr-[32px]">
+                <img src="assets/emergency.png" alt="" srcset="" class="w-[60px] h-[60px] rounded-[16px] bg-[#FFE3E2]/100 mt-[0px] mb-[0px] ml-[0px] mr-[10px]">
+                <i class="fa-regular fa-heart text-gray-500"></i>
+
+            </div>
+            <h1 class="w-[372px] h-[32px] font-bold text-[24px] text-[#111111]/100 mt-[16px] mb-[2px] ml-[32px] mr-[32px]">ব্র্যাক</h1>
+            <p class="w-[372px] h-[21px] text-[24px] text-[#5C5C5C]/100 mt-[2px] mb-[24px] ml-[32px] mr-[32px]">Brac</p>
+            <p class="w-[372px] h-[38px] mt-[24px] mb-[2] ml-[32px] mr-[32px] font-bold text-[#111111]/100 text-[35px]">16445</p>
+            <button class="w-[103px] h-[37px] rounded-[9999px] font-normal text-[18px] mt-[24px] mb-[24px] ml-[32px] mr-[50px] py-6 px-16 bg-[#5C5C5C]/10 flex items-center justify-center"> এনজিও</button>
+
+            <div class=" flex justify-between w-[372px] h-[40px] mt-[24px] mb-[32px] ml-[32px] mr-[32px]">
+                <button class="flex justify-center items-center gap-2 mt-[24px] mb-[32px] ml-[10px] mr-[8px] rounded-[8px] w-[182px] h-[40px] bg-[#FFFFFF] border-[1px] border-gray-300">
+                    <i class="fa-regular fa-copy "></i> Copy</button>
+                <button id="callBtn8" class="callBtn w-[182px] h-[40px] mt-[24px] mb-[32px] ml-[8px] mr-[8px] bg-[#00A63E] rounded-[8px] flex justify-center items-center text-[#FFFFFF]/100">
+                    <i class="fa-solid fa-phone "></i> Call</button>
+
+            </div>
+          
+                
+
+            </div>
+
+        <!-- card9 -->
+        <div class="w-[450px] h-[420px] rounded-[12px] bg-[#FFFFFF]/100">
+            <div class="flex justify-between w-[372px] h-[60px] mb-[16px] mt-[32px] ml-[32px] mr-[32px]">
+                <img src="assets/emergency.png" alt="" srcset="" class="w-[60px] h-[60px] rounded-[16px] bg-[#FFE3E2]/100 mt-[0px] mb-[0px] ml-[0px] mr-[10px]">
+                <i class="fa-regular fa-heart text-gray-500"></i>
+
+            </div>
+            <h1 class="w-[372px] h-[32px] font-bold text-[24px] text-[#111111]/100 mt-[16px] mb-[2px] ml-[32px] mr-[32px]">বাংলাদেশ রেলওয়ে</h1>
+            <p class="w-[372px] h-[21px] text-[24px] text-[#5C5C5C]/100 mt-[2px] mb-[24px] ml-[32px] mr-[32px]">Bangladesh Railway</p>
+            <p class="w-[372px] h-[38px] mt-[24px] mb-[2] ml-[32px] mr-[32px] font-bold text-[#111111]/100 text-[35px]">163</p>
+            <button class="w-[103px] h-[37px] rounded-[9999px] font-normal text-[18px] mt-[24px] mb-[24px] ml-[32px] mr-[50px] py-6 px-16 bg-[#5C5C5C]/10 flex items-center justify-center">পরিবহন </button>
+            <div class=" flex justify-between w-[372px] h-[40px] mt-[24px] mb-[32px] ml-[32px] mr-[32px]">
+                <button class="flex justify-center items-center gap-2 mt-[24px] mb-[32px] ml-[10px] mr-[8px] rounded-[8px] w-[182px] h-[40px] bg-[#FFFFFF] border-[1px] border-gray-300">
+                    <i class="fa-regular fa-copy "></i> Copy</button>
+                <button id="callBtn9" class=" callBtn w-[182px] h-[40px] mt-[24px] mb-[32px] ml-[8px] mr-[8px] bg-[#00A63E] rounded-[8px] flex justify-center items-center text-[#FFFFFF]/100">
+                    <i class="fa-solid fa-phone "></i> Call</button>
+
+            </div>
+          
+                
+
+            </div>
+
+        </div>
+
 
     </div>
-    <h3 class="w-full h-auto font-bold text-[24px] text-[#111111]/100 mt-[16px] mb-[2px] ml-[32px] mr-[32px]">জাতীয় জরুরি সেবা</h3>
-    <p class="w-full h-auto text-[#5C5C5C]/100 ml-[32px] mr-[32px] mt-[2px] mb-[24px]">National Emergency</p>
-    <p class="w-full h-auto mt-[24px] mb-[16px] ml-[32px] mr-[32px] font-extrabold text-[#111111]/100">999</p>
-    <button class="w-auto h-auto rounded-[9999px] bg-gray-100 text-[#5C5C5C] mt-[24px] mb-[16px] ml-[32px] mr-[32px]">সার্বজনীন</button>
-        <div class="flex justify-between">
-    <div class="flex space-x-4">
-        <button id="copyBtn" class="flex items-center justify-center space-x-2 bg-white text-[#5C5C5C] px-4 py-2 rounded-[8px] w-[182px] h-[40px] rounded border border-gray-500">
-            <i class="fa-regular fa-copy"></i>
-            <span>Copy</span>
-        </button>
-        <button id="callBtn" class="flex items-center justify-center space-x-2 bg-[#00A63E] text-white px-4 py-2 rounded-[8px] w-[182px] h-[40px] ">
-            <i class="fa-solid fa-phone"></i>
-            <span>Call</span>
-        </button>
-
-
-
-
-
-<body>
     <script>
        
   
-        const callBtn = document.getElementById('callBtn');
+        const callBtns = document.querySelectorAll('.callBtn');
         const callHistoryContainer = document.getElementById('callHistoryContainer');
         const callList = document.getElementById('callList');
         const clearBtn = document.getElementById('clearBtn');
@@ -71,20 +263,22 @@
             "জাতীয় জরুরি সেবা <br> 999",
             ];
             let callIndex = 0;
-        callBtn.addEventListener('click',()=> {
-            callHistoryContainer.classList.remove('hidden');
-
-            const callItem = document.createElement('div');
-            const now = new Date();
-            const timeString = now.toLocaleTimeString();
+            callBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    callHistoryContainer.classList.remove('hidden');
+                    const callItem = document.createElement('div');
+                    const now = new Date();
+                    const timeString = now.toLocaleDateString();
+        
             const name = callNames[callIndex % callNames.length];
             callIndex++;
-            callItem.classname = "flex justify-between items-center border-b pb-1";
+            callItem.className = "flex justify-between items-center border-b pb-1";
             callItem.innerHTML = `<span>${name}</span>
             <span>${timeString}</span>`;
             callList.appendChild(callItem);
         });
-        clearBtn.addEventListener('click',()=> {
+        });
+        clearBtn.addEventListener('click',() => {
             callList.innerHTML = '';
             callIndex = 0;
 
